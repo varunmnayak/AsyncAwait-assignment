@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Async Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>With Async vs Without Async Demo</h1>
+        <p class="subtitle">Choose a method to fetch user data</p>
+
+        <div class="method-selector">
+            <div class="method-card" onclick="startFetch('async', this)">
+                <h3>With Async</h3>
+            </div>
+
+            <div class="method-card" onclick="startFetch('promise', this)">
+                <h3>Without Async</h3>
+            </div>
+        </div>
+
+        <div id="app"></div>
+
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>
